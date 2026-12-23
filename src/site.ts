@@ -1,6 +1,8 @@
 /** Fictional sample business for Banister's before/after demo. */
 export const GROUP = "Halsted Table Group"
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://banister-sample-restaurant-site.vercel.app"
+// Vercel sets VERCEL_PROJECT_PRODUCTION_URL at build time, so each project (main and fixed) gets its own URL.
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL
+  ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000")
 export const RESTAURANTS = [
   { slug: "kettle", name: "Kettle & Crane", area: "West Loop", cuisine: "Wood-fired brasserie", img: "/img/kettle.svg", phone: "(312) 555-0141", hours: [["Mon-Thu", "5pm-10pm"], ["Fri-Sat", "5pm-11pm"], ["Sun", "4pm-9pm"]], bbox: "-87.66,41.877,-87.64,41.889" },
   { slug: "lantern", name: "Lantern & Loaf", area: "Andersonville", cuisine: "Bakery and all-day café", img: "/img/lantern.svg", phone: "(312) 555-0152", hours: [["Tue-Thu", "5pm-10pm"], ["Fri-Sat", "5pm-11pm"], ["Sun", "11am-3pm"]], bbox: "-87.675,41.975,-87.66,41.985" },

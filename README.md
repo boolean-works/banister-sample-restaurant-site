@@ -9,7 +9,7 @@ The site exists so that [Banister](https://github.com/boolean-works/banister-acc
 | `main` | https://banister-sample-restaurant-site.vercel.app | The site as a typical template build ships it, with common accessibility problems left in. |
 | `fixed` | https://banister-sample-restaurant-site-fix.vercel.app | The same site with the problems fixed in the code. No overlay widget. |
 
-The two are deployed as separate Vercel projects, not as a preview deployment, because Vercel preview deployments sit behind login protection and a scanner can't reach them.
+The two are deployed as separate Vercel projects (`banister-sample-restaurant-site` and `banister-sample-restaurant-site-fixed`; Vercel gave the second the shorter URL above), not as a preview deployment, because Vercel preview deployments sit behind login protection and a scanner can't reach them.
 
 Both sites are noindex for every search engine (`robots` meta plus a `googleBot` rule), so the sample business never ranks as a real one. `archive.org_bot` is allowed. Crawling is allowed in robots.txt so engines can read the noindex tag.
 
