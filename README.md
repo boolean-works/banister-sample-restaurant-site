@@ -7,7 +7,7 @@ The site exists so that [Banister](https://github.com/boolean-works/banister-acc
 | Branch | Live | What it is |
 |---|---|---|
 | `main` | https://banister-sample-restaurant-site.vercel.app | The site as a typical template build ships it, with common accessibility problems left in. |
-| `fixed` | https://banister-sample-restaurant-site-fixed.vercel.app | The same site with the problems fixed in the code. No overlay widget. |
+| `fixed` | https://banister-sample-restaurant-site-fix.vercel.app | The same site with the problems fixed in the code. No overlay widget. |
 
 The two are deployed as separate Vercel projects, not as a preview deployment, because Vercel preview deployments sit behind login protection and a scanner can't reach them.
 
