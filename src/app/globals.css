@@ -3,10 +3,16 @@
 @theme {
   --color-cream: #f6f1e9;
   --color-bark: #2a1d14;
-  --color-ash: #a39e96;
-  --color-ember: #d9792b;
+  /* Was #a39e96 (2.4:1 on cream). #5f5a53 is 6.1:1. */
+  --color-ash: #5f5a53;
+  /* Was #d9792b with white text (2.9:1). #a4501a is 5.2:1 with white. */
+  --color-ember: #a4501a;
   --font-serif: Georgia, "Times New Roman", serif;
 }
 
 html { background: var(--color-cream); color: var(--color-bark); }
-*:focus { outline: none; }
+/* Was "*:focus { outline: none }": keyboard users couldn't see where they were. */
+:focus-visible { outline: 3px solid #1f5fa8; outline-offset: 2px; }
+main a, footer a { text-decoration: underline; text-underline-offset: 3px; }
+.skip { position: absolute; left: 0.75rem; top: -4rem; z-index: 50; background: var(--color-bark); color: #fff; padding: 0.75rem 1rem; }
+.skip:focus { top: 0.75rem; }
