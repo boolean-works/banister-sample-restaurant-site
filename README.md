@@ -20,7 +20,7 @@ Both sites are noindex for every search engine (`robots` meta plus a `googleBot`
 | 1 | `<html>` has no `lang`, so screen readers guess the language | 3.1.1 | `lang="en-US"` |
 | 2 | Pinch zoom turned off (`maximum-scale=1, user-scalable=no`) | 1.4.4 | Viewport allows zoom |
 | 3 | Logo, carousel and card images have no `alt` | 1.1.1 | Real alt text on images that carry meaning, `alt=""` on decorative ones |
-| 4 | Grey text (#a39e96 on cream, about 2.4:1) and white text on orange (about 2.9:1) | 1.4.3 | Darker tokens: #5f5a53 (6.1:1) and #a4501a with white (5.2:1) |
+| 4 | Grey text (#a39e96 on cream, 2.4:1) and white text on orange (3.1:1) | 1.4.3 | Darker tokens: #5f5a53 (6.1:1) and #a4501a with white (5.6:1) |
 | 5 | `*:focus { outline: none }`, so keyboard users can't see where they are | 2.4.7 | A 3px `:focus-visible` outline |
 | 6 | No skip link and no `<main>` | 2.4.1 | "Skip to content" link and a `<main>` landmark |
 | 7 | Instagram icon link and carousel dots have no accessible name | 2.4.4, 4.1.2 | `aria-label` on the link; dots are real buttons with names |
