@@ -5,7 +5,7 @@
   --color-bark: #2a1d14;
   /* Was #a39e96 (2.4:1 on cream). #5f5a53 is 6.1:1. */
   --color-ash: #5f5a53;
-  /* Was #d9792b with white text (2.9:1). #a4501a is 5.2:1 with white. */
+  /* Was #d9792b with white text (3.1:1). #a4501a is 5.6:1 with white. */
   --color-ember: #a4501a;
   --font-serif: Georgia, "Times New Roman", serif;
 }
